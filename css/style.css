@@ -1,0 +1,42 @@
+/* Saylani Theme */
+
+/* Buttons */
+.btn-saylani {
+    background-color: #66b032;
+    color: white;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-saylani:hover {
+    background-color: #55912b;
+}
+
+/* Navbar brand text */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Body background and cards */
+body {
+    background-color: white;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Table headers */
+table th {
+    background-color: #0057a8;
+    color: white;
+}
+
+/* Table rows hover */
+table tbody tr:hover {
+    background-color: #f2f2f2;
+}
